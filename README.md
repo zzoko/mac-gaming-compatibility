@@ -15,12 +15,3 @@
 ## Community
 
 [Suggestions, feedback & general chat ↗](https://github.com/zzoko/mac-gaming-compatibility/discussions/2)
-
-## Support
-
-Optional contributions help support the compatibility work.
-
-<p>
-  <a href="https://ko-fi.com/andreiii22"><img src="docs/images/support-kofi.svg" alt="Support on Ko-fi" width="250" height="64"></a>&nbsp;
-  <a href="https://github.com/sponsors/zzoko"><img src="docs/images/github-sponsors.svg" alt="Support through GitHub Sponsors" width="250" height="64"></a>
-</p>
