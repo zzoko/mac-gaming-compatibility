@@ -10,14 +10,16 @@
   <a href="https://github.com/zzoko/the-finals-macos-compatibility"><img src="docs/images/the-finals-row-2026-10-30.svg" alt="THE FINALS — Finished. Full compatibility. Project ↗" width="844"></a>
 </p>
 
+<sub>Maintaining compatibility with new CrossOver versions, macOS versions, or game updates depends on the time I have available.</sub>
+
 <details>
 <summary><strong>Other projects</strong></summary>
 
 ![Other projects: Squad — Some progress. Graphics translation working; EAC/EOS integration in progress. WARDOGS — Some progress. Graphics translation working; Elytra kernel-driver compatibility in progress. Star Citizen — Some progress. Graphics translation mostly working; EAC integration in progress.](docs/images/other-projects-table-2026-12-10.svg)
 
-</details>
+<sub>Not every game listed is guaranteed to reach full compatibility.</sub>
 
-<sub>Not every game listed is guaranteed to reach full compatibility. Maintaining compatibility with new CrossOver versions, macOS versions, or game updates depends on the time I have available.</sub>
+</details>
 
 ## Community
 
