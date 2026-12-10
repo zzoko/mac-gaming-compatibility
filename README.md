@@ -2,8 +2,10 @@
 
 <sub>Updated 10 December 2026</sub>
 
+<p><strong>Released</strong></p>
+
 <p>
-  <img src="docs/images/released-header.svg" alt="Released — Game, Status, Notes" width="844"><br>
+  <img src="docs/images/released-header-2026-12-10.svg" alt="Released — Game, Status, Notes" width="844"><br>
   <a href="https://github.com/zzoko/arc-raiders-macos-compatibility"><img src="docs/images/arc-raiders-row-2026-10-30.svg" alt="ARC Raiders — Finished. Full compatibility. Project ↗" width="844"></a><br>
   <a href="https://github.com/zzoko/the-finals-macos-compatibility"><img src="docs/images/the-finals-row-2026-10-30.svg" alt="THE FINALS — Finished. Full compatibility. Project ↗" width="844"></a>
 </p>
